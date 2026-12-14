@@ -5,7 +5,7 @@
   </a>
 </div>
 
-- I study CS at Kyiv-Mohyla Academy
+- CS Student at Kyiv-Mohyla Academy
 - 2x Hackathon & 2x Robotics Winner
 - Launched a Rocket
 - Pet-projects with users:
